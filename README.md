@@ -23,7 +23,7 @@ Hook packages use the same category directories but remain independent APM packa
 | ------------------------- | ---------------------------------------------------------------------------------------------------- |
 | `bootstrap-repo-docs`     | Set up bilingual README and AGENTS docs for a new or minimally scaffolded repository.                |
 | `guide-automated-tests`   | Choose verification across test levels and delegate clear unit, integration, or E2E work.            |
-| `guide-e2e-tests`         | Design, implement, and review E2E tests for externally visible behavior and system-wide operation.   |
+| `guide-e2e-tests`         | Design, implement, and review E2E tests for externally visible behavior and system-wide operation.    |
 | `guide-integration-tests` | Design, implement, and review integration tests for behavior spanning multiple components or layers. |
 | `guide-unit-tests`        | Design, implement, and review unit tests focused on one behavior.                                    |
 | `review-essential-code`   | Review AI-generated or ad hoc changes against root causes and existing ownership boundaries.         |
@@ -40,13 +40,13 @@ Hook packages use the same category directories but remain independent APM packa
 
 ## `writing`
 
-| Skill                             | Description                                                                                                                           |
-| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| `edit-existing-document`          | Fit edits into an existing document structure without adding duplicate or conflicting guidance.                                       |
-| `revise-english-writing`          | Make English technical prose direct and natural while preserving commands, paths, and identifiers.                                    |
-| `revise-japanese-writing`         | Review and revise Japanese technical prose while preserving commands, paths, and identifiers.                                         |
-| `rewrite-final-plan`              | Rewrite an iteratively revised plan as a self-contained final design for readers without the preceding conversation.                  |
-| `summarize-discussion-coherently` | Turn personal discussion logs into coherent structured summaries with the right organizing framework and unresolved points preserved. |
+| Skill                             | Description                                                                                                            |
+| --------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| `edit-existing-document`          | Fit edits into an existing document structure without adding duplicate or conflicting guidance.                        |
+| `revise-english-writing`          | Make English technical prose direct and natural while preserving commands, paths, and identifiers.                     |
+| `revise-japanese-writing`         | Review and revise Japanese technical prose while preserving commands, paths, and identifiers.                          |
+| `rewrite-final-plan`              | Rewrite an iteratively revised plan as a self-contained final design for readers without the preceding conversation.   |
+| `summarize-discussion-coherently` | Turn discussion logs into standalone documents with coherent reasoning, consistent scope, and useful visual structure. |
 
 ## Hook Packages
 
