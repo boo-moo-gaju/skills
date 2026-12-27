@@ -1,31 +1,30 @@
 ---
 name: summarize-discussion-coherently
-description: Turn a discussion, research conversation, or scattered notes into a coherent standalone document for later reading. Use when the user wants the reasoning or decisions synthesized, not merely a shorter recap or a copyedit of existing prose.
+description: Turn a discussion, research conversation, or scattered notes into a standalone document. Use when the user wants the reasoning and decisions synthesized, rather than a shorter recap or copyedit.
 ---
 
 # Summarize Discussion Coherently
 
 ## 1. Decide what the reader needs
 
-- Identify the document's purpose, intended reader, scope, and level of abstraction from the request and discussion. Ask briefly only if missing information materially changes the result.
-- Use Diátaxis to separate explanation (understanding and rationale), how-to (completing a task), reference (looking up facts), and tutorial (learning through practice). For a report meant to preserve understanding, prefer explanation unless the user needs a different outcome. Keep implementation details out of conceptual explanations unless necessary to understand the conclusion.
-- Choose a logical throughline, such as PREP, SCQA, a decision memo, or an issue-structured summary. Do not force a template or name the framework in the output unless requested.
+- Identify the document's purpose, intended reader, scope, and level of abstraction from the request and discussion. Ask brief clarifying questions only when missing context would change the result.
+- Use Diátaxis to separate explanation (understanding and rationale), how-to (completing a task), reference (looking up facts), and tutorial (learning through practice). Default to explanation for a report meant to preserve understanding unless the user asks for another format. Keep implementation details out of conceptual explanations unless the reader needs them to follow the conclusion.
 
 ## 2. Reconstruct the discussion
 
-- Organize by question, reasoning, and outcome rather than chronology, except where sequence matters. Preserve the conclusion and the relevant purpose, constraints, alternatives, and trade-offs that explain it.
-- Distinguish agreed decisions from proposals, assumptions, and unresolved questions. Include next steps only when supported and useful. Do not invent details or fill gaps in partial source material; identify material uncertainty.
-- Write for someone who has not read the conversation. Explain necessary references; omit or generalize private, machine-specific, or irrelevant details. Retain exact identifiers, paths, and source links when needed for understanding, verification, or action.
-- Keep sibling sections at a comparable level of abstraction, and avoid repeating content across sections. Use direct headings and concise prose; separate detailed procedures or specifications when useful.
+- Group content by question, reasoning, and outcome rather than chronology, unless sequence matters. Keep the conclusion along with the purpose, constraints, alternatives, and trade-offs behind it.
+- Distinguish agreed decisions from proposals, assumptions, and open questions. Include next steps only when the discussion supports them and they are useful. Do not invent details to fill gaps in incomplete notes; flag uncertainty instead.
+- Write for a reader who was not in the conversation. Explain referenced context, and omit or generalize private, machine-specific, or irrelevant details. Keep exact identifiers, file paths, and source links when the reader needs them to understand, verify, or act.
+- Keep sibling sections at a similar level of abstraction without repeating points across them. Use direct headings and concise prose, and split out detailed procedures or specifications when helpful.
 
 ## 3. Present and review
 
-Use visual structure actively when it helps the reader:
+Use visual elements when they clarify the text:
 
 - Mermaid for architecture, relationships, flows, or sequences.
-- Markdown tables for meaningful comparisons or mappings.
-- GitHub Markdown alerts, such as `> [!TIP]` and `> [!IMPORTANT]`, for useful advice or consequential facts when the renderer supports them.
+- Markdown tables for comparisons or mappings.
+- GitHub Markdown alerts (such as `> [!TIP]` and `> [!IMPORTANT]`) for key takeaways or advice when the target renderer supports them.
 
-Avoid decorative visuals, duplicated prose, and empty required sections. Return the document in the requested language and format; generating or publishing a file is not implied by a summary request.
+Skip decorative visuals, repeated prose, and empty boilerplate sections. Return the output in the requested language and format; do not create or publish a file unless the user asks for it.
 
-Before finishing, check that a reader without the conversation can explain the main conclusion and why it follows. Verify fidelity to the source, consistent abstraction, relevance, and visual clarity. Revise any gaps or unnecessary detail.
+Before finishing, check that someone without the original conversation can explain the main conclusion and how the reasoning supports it. Verify source accuracy, consistent abstraction, relevance, and readability, and trim any gaps or extra detail.
