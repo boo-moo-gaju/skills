@@ -6,11 +6,11 @@ Reusable agent skills maintained by zawa-kyo for [apm](https://github.com/micros
 
 Skills are grouped under category directories. Each skill package lives at `<category>/<skill>`.
 
-| Category   | Use for                                                                                 |
-| ---------- | --------------------------------------------------------------------------------------- |
-| `dev`      | Development and coding work, including design, implementation, and review.              |
-| `thinking` | Thinking support, including reasoning, decision-making, and structured discussion.      |
-| `writing`  | Writing support, including prose editing, document maintenance, and summaries. |
+| Category   | Use for                                                                            |
+| ---------- | ---------------------------------------------------------------------------------- |
+| `dev`      | Development and coding work, including design, implementation, and review.         |
+| `thinking` | Thinking support, including reasoning, decision-making, and structured discussion. |
+| `writing`  | Writing support, including prose editing, document maintenance, and summaries.     |
 
 Each skill directory contains the English and Japanese skill definitions plus agent metadata.
 
