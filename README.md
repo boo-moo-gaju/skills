@@ -40,13 +40,13 @@ Hook packages use the same category directories but remain independent APM packa
 
 ## `writing`
 
-| Skill                             | Description                                                                                                                           |
-| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| `edit-existing-document`          | Fit edits into an existing document structure without adding duplicate or conflicting guidance.                                       |
-| `revise-english-writing`          | Make English technical prose direct and natural while preserving commands, paths, and identifiers.                                    |
-| `revise-japanese-writing`         | Review and revise Japanese technical prose while preserving commands, paths, and identifiers.                                         |
-| `rewrite-final-plan`              | Rewrite an iteratively revised plan as a self-contained final design for readers without the preceding conversation.                  |
-| `summarize-discussion-coherently` | Turn personal discussion logs into coherent structured summaries with the right organizing framework and unresolved points preserved. |
+| Skill                             | Description                                                                                                            |
+| --------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| `edit-existing-document`          | Fit edits into an existing document structure without adding duplicate or conflicting guidance.                        |
+| `revise-english-writing`          | Make English technical prose direct and natural while preserving commands, paths, and identifiers.                     |
+| `revise-japanese-writing`         | Review and revise Japanese technical prose while preserving commands, paths, and identifiers.                          |
+| `rewrite-final-plan`              | Rewrite an iteratively revised plan as a self-contained final design for readers without the preceding conversation.   |
+| `summarize-discussion-coherently` | Turn discussion logs into standalone documents with coherent reasoning, consistent scope, and useful visual structure. |
 
 ## Hook Packages
 
